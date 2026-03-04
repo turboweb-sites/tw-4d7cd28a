@@ -1,0 +1,10 @@
+import { Alert } from '../types';
+
+export const alerts: Alert[] = [
+  { id: 'A001', type: 'price', severity: 'critical', title: 'Steel Price Surge Alert', message: 'Structural steel (A992) prices up 3.2% this week. Forecast models predict continued increase through Q1 2025. Consider accelerating procurement for P001 and P005.', timestamp: '2024-12-15T08:00:00Z', read: false, actionRequired: true },
+  { id: 'A002', type: 'weather', severity: 'warning', title: 'Tropical Storm Watch — Miami', message: 'NOAA issued tropical storm watch for South Florida. Expected landfall in 72 hours. Miami Waterfront Tower (P001) may need site preparation.', timestamp: '2024-12-15T06:30:00Z', read: false, actionRequired: true },
+  { id: 'A003', type: 'supply', severity: 'warning', title: 'Lumber Price Drop Opportunity', message: 'Douglas Fir prices down 4.5% — lowest in 6 months. ML model suggests buying window for next 2-3 weeks before seasonal rebound. Potential savings: $127K across active projects.', timestamp: '2024-12-14T14:00:00Z', read: true, actionRequired: false },
+  { id: 'A004', type: 'delay', severity: 'critical', title: 'NYC Permit Delay — Hudson Yards', message: 'DOB permit review extended 15 additional business days. Cascade analysis shows 30-day total impact on critical path. Escalation recommended.', timestamp: '2024-12-14T11:00:00Z', read: false, actionRequired: true },
+  { id: 'A005', type: 'budget', severity: 'warning', title: 'Budget Variance Alert — Austin Campus', message: 'Austin Tech Campus (P002) material costs 8.3% over estimate. Primary driver: imported curtain wall system (+22%). Review alternates recommended.', timestamp: '2024-12-13T16:00:00Z', read: true, actionRequired: true },
+  { id: 'A006', type: 'price', severity: 'info', title: 'Copper Prices Stabilizing', message: 'After 3 months of volatility, copper wire prices showing stabilization trend. 30-day forecast: +1.2% (within normal range).', timestamp: '2024-12-13T08:00:00Z', read: true, actionRequired: false },
+];
